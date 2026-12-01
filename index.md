@@ -61,9 +61,15 @@ Yakun Ju is currently a "ZhuFeng" Distinguished Professor in the State Key Labor
 ## Selected Publication (5 Years)
 **Optimal Transport Minimization: Learning Implicit Distribution Invariance for One-Shot Object Detection**  
 Cong Zhang, Zihang Lyu, Jun Xiao,  **Yakun Ju✉**, Kin-Man Lam, Qi Wang.  
-  *IEEE Transactions on Multimedia (TMM)*, 2026. [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0031320326010794)
+  *IEEE Transactions on Multimedia (TMM)*, 2026. [[Paper]](https://ieeexplore.ieee.org/abstract/document/11793879/)
 <br>
 <br>
+**Radiology Report Generation in the Foundation-Model Era: A Three-Axis Survey of Architectures, Inductive Priors, and Training Paradigms**  
+Hao Xie, Yucheng Fan, Peirong Liu, N.F. Law, Zhen Jia, **Yakun Ju✉**, Junyu Dong. 
+  *Machine Intelligence Research (MIR)*, 2026. [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0031320326010794)
+<br>
+<br>
+
 **Clinically-Informed Prompt Learning for Explainable Diagnosis with Biomedical Vision-Language Models**  
 Hao Xie, Yucheng Fan, N.F. Law, Yong-Ping Zheng, Sai Ho Ling, Yang Hu, **Yakun Ju✉**.  
   *Pattern Recognition (PR)*, 2026. [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0031320326010794)
