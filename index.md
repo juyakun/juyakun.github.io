@@ -65,7 +65,7 @@ Cong Zhang, Zihang Lyu, Jun Xiao,  **Yakun Ju✉**, Kin-Man Lam, Qi Wang.
 <br>
 <br>
 **Radiology Report Generation in the Foundation-Model Era: A Three-Axis Survey of Architectures, Inductive Priors, and Training Paradigms**  
-Hao Xie, Yucheng Fan, Peirong Liu, N.F. Law, Zhen Jia, **Yakun Ju✉**, Junyu Dong. 
+Hao Xie, Yucheng Fan, Peirong Liu, N.F. Law, Zhen Jia, **Yakun Ju✉**, Junyu Dong.  
   *Machine Intelligence Research (MIR)*, 2026. [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0031320326010794)
 <br>
 <br>
